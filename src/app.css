@@ -1,0 +1,12 @@
+/* src/App.css */
+
+/* Styling untuk container utama */
+.container {
+  /* Anda sudah menggunakan inline style untuk max-width, margin, dan padding */
+  /* Jika Anda ingin menambahkan style di sini, ini adalah tempatnya. */
+  /* Contoh: */
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* Tambahkan sedikit bayangan */
+}
+
+/* Anda bisa menambahkan styling untuk list atau form di sini jika Anda ingin menghapus inline style */

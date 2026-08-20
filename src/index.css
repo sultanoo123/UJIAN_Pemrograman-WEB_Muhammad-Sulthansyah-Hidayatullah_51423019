@@ -1,0 +1,39 @@
+/* src/index.css */
+
+/* Atur variabel warna dasar untuk Dark Mode */
+:root {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* Warna untuk Dark Mode */
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424; /* Background gelap */
+
+  /* Reset margin dan padding bawaan browser */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh; /* Pastikan tinggi halaman penuh */
+}
+
+/* Styling dasar untuk tombol */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
